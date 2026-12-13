@@ -1,0 +1,39 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "augusto",
+  "description": "Claude plugins from Augusto Digital, the AI Activation Partner for mid-market companies.",
+  "owner": {
+    "name": "Augusto Digital",
+    "url": "https://augusto.digital"
+  },
+  "plugins": [
+    {
+      "name": "personal-second-brain",
+      "displayName": "Personal Second Brain by Augusto",
+      "source": {
+        "source": "git-subdir",
+        "url": "augusto-plugins/personal-second-brain",
+        "path": "plugins/personal-second-brain"
+      },
+      "description": "Your second brain, end to end, with Claude: start one from scratch or from your existing notes, keep it well-organized, and put it to work with guided activation, scheduled capture from your tools, dashboards, a daily brief, evening wrap, inbox triage, action list, open-thread tracking, weekly review, meeting capture and on-demand briefs. Share safe slices with people you name, and connect the slices they share with you.",
+      "category": "productivity",
+      "author": {
+        "name": "Brian Anderson, Augusto Digital",
+        "url": "https://augusto.digital"
+      },
+      "homepage": "https://github.com/augusto-plugins/personal-second-brain",
+      "keywords": [
+        "second-brain",
+        "personal-brain",
+        "obsidian",
+        "para",
+        "notes",
+        "sharing",
+        "daily-brief",
+        "weekly-review",
+        "inbox",
+        "meetings"
+      ]
+    }
+  ]
+}
